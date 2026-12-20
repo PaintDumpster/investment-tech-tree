@@ -2,8 +2,8 @@
   "tree_name": "fossil_fuel_tt_v2",
   "source_file": "data/fossil_fuel_tt_v2.json",
   "file_md5": "af2dafc56bc573f0235f383e13d55cfb",
-  "git_commit": "e3e674d",
-  "run_timestamp_utc": "2026-12-19T07:26:15.361035+00:00",
+  "git_commit": "852c52e",
+  "run_timestamp_utc": "2026-12-20T07:34:49.040077+00:00",
   "num_simulations": 100,
   "simulation_option": "option_3"
 }
